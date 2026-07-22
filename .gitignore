@@ -1,0 +1,32 @@
+# =============================================================================
+# Git Ignore Rules - Lean CRM Project
+# =============================================================================
+
+# 1. Output Excel Files (Generated Data & Tests)
+# فایل‌های اکسل تولیدشده باید نادیده گرفته شوند تا مخزن سنگین نشود
+*.xlsx
+*.xls
+*.csv
+
+# 2. Python Environment & Cache
+# فایل‌های موقت پایتون و محیط‌های مجازی
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# 3. IDEs & Editors Settings
+# تنظیمات شخصی ادیتورها
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 4. OS Temporary Files
+# فایل‌های موقت سیستم‌عامل (مثل ویندوز یا مک)
+Thumbs.db
+Desktop.ini
+.DS_Store
